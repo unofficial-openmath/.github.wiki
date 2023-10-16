@@ -32,7 +32,68 @@ Any application that understands the CD named `arith1`, located in `http://www.o
 
 ## Mathematical objects
 
-WIP
+> There are several encodings for OpenMath objects, but we're gonna stick with XML for the examples.
+
+The standard groups *basic* objects (the leaves of the object tree) and *compound* objects (the intermediate nodes).
+
+### Basic objects
+
+#### Integers
+
+They are encoded using the **`OMI`** element.
+
+```xml
+<OMI>42<OMI>
+```
+
+#### Floating point
+
+They are encoded using the **`OMF`** element, inside the `dec` attribute if it is expressed in base 10 or `hex` for base 16.
+
+```xml
+<OMF dec="3.1415"/>
+```
+
+#### Character strings
+
+They are encoded using the **`OMSTR`** element. The content is interpreted as Unicode.
+
+```xml
+<OMSTR>Foo Bar</OMSTR>
+```
+
+#### Bytearrays
+
+They are encoded using the **`OMB`** element. The content is interpreted as base64.
+
+```xml
+<OMB>WW91IGZvdW5kIG1lIQo=</OMB>
+```
+
+#### Symbols
+
+They are encoded using the **`OMS`** element. They have three attributes:
+
+Attribute|Description
+--|--
+`name`|Name of the symbol.
+`cd`|Name of the CD that defines the symbol.
+`cdbase`| (Optional) URI to disambiguate between two content dictionaries with the same name.
+
+```xml
+<OMS cdbase="http://openmath.org/cd" cd="arith1" name="plus"/>
+```
+
+#### Variables
+
+They are encoded with the **`OMV`** element, in its only attribute `name`.
+
+```xml
+<OMV name="x"/>
+```
+
+### Compound objects
+> WIP
 
 ## Content Dictionaries
 
