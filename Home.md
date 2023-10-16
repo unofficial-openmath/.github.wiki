@@ -10,4 +10,4 @@ The OpenMath standard has existed for a long, long time. However, the target of 
 
 ### What about the official project?
 
-Any curious developer is encouraged to visit [openmath.org](https://openmath.org) to explore the current status of the project. Our experience has been marred by outdated documentation, obsolete software, and broken links. Our project's purpose is aligned with the goals of the OpenMath Society. We aim to provide accessible documentation  and to develop software independently and collaboratively, adopting a modern open-source project management philosophy.
+Any curious developer is encouraged to visit [openmath.org](https://openmath.org) to explore the current status of the project. Our experience, which includes finding a clear introductory tutorial and a comprehensible explanation of the whole standard, has been marred by other outdated documentation, obsolete software, and broken links. Our project's purpose is aligned with the goals of the OpenMath Society. We aim to provide complementary, accessible documentation and to develop software independently and collaboratively, adopting a modern open-source project management philosophy.
