@@ -19,4 +19,6 @@ Any curious developer is encouraged to visit [openmath.org](https://openmath.org
 
 In this wiki we try to reorganize usable existing documentation and complement it with our own, to create a more clear roadmap to learn about OpenMath, how to use it and how to contribute.
 
+- If you are completely new, then head to [Quickstart to OpenMath](Quickstart-to-OpenMath)
+
 As this project is still in development, more documentation shall be coming soon!
